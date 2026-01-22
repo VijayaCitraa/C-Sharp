@@ -48,7 +48,7 @@ class Program
 
         double result = 0;
 
-        switch (choice)
+        switch (choice)  //conditional statement
         {
             case 1:
                 result = calc.Add(num1, num2);
