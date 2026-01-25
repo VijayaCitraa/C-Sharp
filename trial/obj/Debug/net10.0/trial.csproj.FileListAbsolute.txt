@@ -1,0 +1,15 @@
+C:\c# practices\trial\trial\bin\Debug\net10.0\trial.exe
+C:\c# practices\trial\trial\bin\Debug\net10.0\trial.deps.json
+C:\c# practices\trial\trial\bin\Debug\net10.0\trial.runtimeconfig.json
+C:\c# practices\trial\trial\bin\Debug\net10.0\trial.dll
+C:\c# practices\trial\trial\bin\Debug\net10.0\trial.pdb
+C:\c# practices\trial\trial\obj\Debug\net10.0\trial.GeneratedMSBuildEditorConfig.editorconfig
+C:\c# practices\trial\trial\obj\Debug\net10.0\trial.AssemblyInfoInputs.cache
+C:\c# practices\trial\trial\obj\Debug\net10.0\trial.AssemblyInfo.cs
+C:\c# practices\trial\trial\obj\Debug\net10.0\trial.csproj.CoreCompileInputs.cache
+C:\c# practices\trial\trial\obj\Debug\net10.0\trial.dll
+C:\c# practices\trial\trial\obj\Debug\net10.0\refint\trial.dll
+C:\c# practices\trial\trial\obj\Debug\net10.0\trial.pdb
+C:\c# practices\trial\trial\obj\Debug\net10.0\trial.genruntimeconfig.cache
+C:\c# practices\trial\trial\obj\Debug\net10.0\ref\trial.dll
+C:\c# practices\trial\trial\obj\Debug\net10.0\trial.sourcelink.json

@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\c# practices\\trial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5113889F-B4F7-4C88-B172-13A3DE70FE8E}|..\\Employee\\Employee.csproj|c:\\c# practices\\employee\\code.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "code.cs",
+              "DocumentMoniker": "C:\\c# practices\\Employee\\code.cs",
+              "RelativeDocumentMoniker": "..\\Employee\\code.cs",
+              "ToolTip": "C:\\c# practices\\Employee\\code.cs",
+              "RelativeToolTip": "..\\Employee\\code.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T07:26:05.262Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
